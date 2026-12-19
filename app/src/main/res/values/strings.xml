@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Bihari Babu</string>
+    <string name="app_tagline">Sab Kuchh Jaane Wala Bihari Dost</string>
+    <string name="demo_notice_title">Demo Mode Active</string>
+    <string name="demo_notice_body">Live Gemini AI responses require Firebase to be enabled. Showing sample Bihari Babu answers for now.</string>
+    <string name="search_placeholder">Search knowledge, chat, or Play Store…</string>
+    <string name="ask_placeholder">Puchhiye ka jaane ke ba… (Ask anything)</string>
+    <string name="send_question_cd">Send question to Bihari Babu</string>
+    <string name="clear_search_cd">Clear search query</string>
+    <string name="listen_answer_cd">Listen to Bihari Babu</string>
+    <string name="stop_listening_cd">Stop speaking</string>
+    <string name="copy_answer_cd">Copy answer</string>
+    <string name="search_play_store_action">Search \"%1$s\" on Play Store</string>
+    <string name="ask_babu_action">Ask Bihari Babu: \"%1$s\"</string>
+    <string name="tab_chat">Batiyao</string>
+    <string name="tab_explore">Gyan Hub</string>
+    <string name="tab_settings">Bhasha</string>
+    <string name="new_chat_cd">Start fresh conversation</string>
+    <string name="dialect_section_title">Boli Chuno (Choose Dialect)</string>
+    <string name="script_section_title">Likhai (Script Style)</string>
+    <string name="voice_section_title">Aawaz &amp; Bolchal (Voice)</string>
+    <string name="play_store_open_error">Play Store or browser could not be opened on this device.</string>
+    <string name="copied_toast">Jawab copy ho gail!</string>
+</resources>
